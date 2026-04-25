@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Local runs and generated artifacts
+data/
